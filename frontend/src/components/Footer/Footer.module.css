@@ -234,6 +234,13 @@
 .bottomInner a:hover {
   color: #fff;
 }
+.bottomInner .credit {
+  color: #fff;
+  font-weight: 700;
+}
+.bottomInner .credit:hover {
+  color: var(--color-secondary);
+}
 
 @media (max-width: 860px) {
   .grid {

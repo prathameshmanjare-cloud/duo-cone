@@ -118,6 +118,12 @@ export function Footer() {
           </p>
           <div className={styles.bottomRow}>
             <span>© {year} DuoCone. {t({ en: "All rights reserved.", de: "Alle Rechte vorbehalten." })}</span>
+            <span>
+              {t({ en: "Designed & Developed by", de: "Design & Entwicklung:" })}{" "}
+              <a className={styles.credit} href="https://artisticduckk.com/" target="_blank" rel="noopener">
+                ArtisticDuckk
+              </a>
+            </span>
             <nav>
               <Link to="/legal-notice/">{t({ en: "Legal Notice", de: "Impressum" })}</Link>
               <Link to="/terms/">{t({ en: "Terms & Conditions", de: "AGB" })}</Link>
